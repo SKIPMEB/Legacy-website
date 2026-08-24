@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Legacy Reports</title>
+  </head>
+  <body>
+    <main id="app" class="hidden">
+      <button id="backdrop" aria-label="Stäng"></button>
+      <section class="panel">
+        <div class="glow"></div>
+        <header>
+          <div class="icon">!</div>
+          <div>
+            <p class="eyebrow">LEGACY STAFF</p>
+            <h1>Skapa report</h1>
+          </div>
+          <button id="close" class="close" aria-label="Stäng">×</button>
+        </header>
+
+        <p class="intro">Beskriv vad du behöver hjälp med. Staff kan svara både ingame och från portalen.</p>
+
+        <form id="form">
+          <label for="message">Vad har hänt?</label>
+          <textarea id="message" maxlength="1500" minlength="5" rows="7" placeholder="Beskriv problemet tydligt, vilka som är inblandade och var du befinner dig..." required></textarea>
+          <div class="meta">
+            <span>F7 eller ESC för att stänga</span>
+            <span id="counter">0 / 1500</span>
+          </div>
+          <p id="status" role="status"></p>
+          <button id="submit" class="submit" type="submit">
+            <span>Skicka till staff</span>
+            <span class="arrow">→</span>
+          </button>
+        </form>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

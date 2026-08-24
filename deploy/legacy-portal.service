@@ -1,0 +1,15 @@
+[Unit]
+Description=Legacy Portal Website
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/root/legacy/legacy-portal-v4
+ExecStart=/usr/bin/npm run start:web
+Restart=always
+RestartSec=5
+Environment=NODE_ENV=production
+Environment=PORT=3000
+
+[Install]
+WantedBy=multi-user.target

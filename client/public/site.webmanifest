@@ -1,0 +1,16 @@
+{
+  "name": "Legacy Roleplay",
+  "short_name": "Legacy RP",
+  "description": "Svensk FiveM-server med whitelist, serverkö och community.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#071421",
+  "theme_color": "#071421",
+  "icons": [
+    {
+      "src": "/images/legacy-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

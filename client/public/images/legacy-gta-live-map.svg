@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2100" role="img" aria-label="Legacy atlas live map">
+  <defs>
+    <linearGradient id="sea" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#071522"/>
+      <stop offset="0.48" stop-color="#0b2436"/>
+      <stop offset="1" stop-color="#06101b"/>
+    </linearGradient>
+    <linearGradient id="land" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#31453b"/>
+      <stop offset="0.45" stop-color="#41523e"/>
+      <stop offset="1" stop-color="#22332d"/>
+    </linearGradient>
+    <linearGradient id="city" x1="0" x2="1">
+      <stop offset="0" stop-color="#384352"/>
+      <stop offset="1" stop-color="#202b38"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#000" flood-opacity=".45"/>
+    </filter>
+    <pattern id="minorGrid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0H0V80" fill="none" stroke="#a7d3ff" stroke-opacity=".035" stroke-width="2"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="2100" fill="url(#sea)"/>
+  <rect width="1600" height="2100" fill="url(#minorGrid)"/>
+
+  <g filter="url(#shadow)">
+    <path fill="url(#land)" stroke="#91c7a7" stroke-opacity=".55" stroke-width="7" d="
+      M704 69
+      C596 79 517 144 483 248
+      C442 373 382 434 310 514
+      C228 606 202 746 248 865
+      C290 973 251 1035 181 1115
+      C102 1205 76 1329 133 1438
+      C201 1569 333 1549 391 1652
+      C450 1757 507 1975 675 2029
+      C793 2067 894 1992 965 1883
+      C1032 1781 1177 1762 1254 1681
+      C1328 1603 1368 1468 1325 1355
+      C1283 1244 1303 1171 1377 1087
+      C1458 995 1484 863 1430 749
+      C1378 639 1286 618 1239 520
+      C1190 419 1219 315 1148 224
+      C1052 101 888 46 704 69Z"/>
+
+    <path fill="#475233" opacity=".95" d="M463 274c-79 76-100 174-71 265 33 106-5 194-69 272-57 69-68 154-27 225 50 86 20 168-48 238-72 74-76 165-22 235 44 57 136 54 183 119 63 86 67 243 188 301 90 43 172-1 232-88 73-106 191-116 274-185 78-65 104-164 70-252-47-121-9-225 68-307 87-93 82-202 23-281-70-94-151-96-190-207-33-94 1-200-75-277-104-104-374-137-537-58Z"/>
+
+    <path fill="url(#city)" opacity=".97" d="M469 1331c122-111 282-154 470-120 187 34 309 137 346 284 28 110-24 213-122 276-130 84-329 120-519 63-169-51-273-164-278-293-3-80 29-151 103-210Z"/>
+    <path fill="#263041" opacity=".92" d="M626 1177c78-62 218-58 298 2 67 51 81 124 35 178-70 82-250 86-335 16-65-53-66-141 2-196Z"/>
+    <path fill="#566d52" opacity=".95" d="M672 313c122-54 264-30 353 49 70 63 74 154 15 209-80 75-243 78-358 3-112-73-117-214-10-261Z"/>
+  </g>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#f8f1d0" stroke-width="13" stroke-opacity=".85" d="M557 1881C624 1665 705 1509 838 1393c144-125 289-205 361-386 44-110 86-207 155-288"/>
+    <path stroke="#f8f1d0" stroke-width="12" stroke-opacity=".82" d="M322 1454c157-18 328-43 468-104 139-61 254-143 369-242"/>
+    <path stroke="#f8f1d0" stroke-width="11" stroke-opacity=".78" d="M397 842c152 44 303 95 427 190 137 104 247 240 343 406"/>
+    <path stroke="#f8f1d0" stroke-width="10" stroke-opacity=".78" d="M515 360c114 84 217 157 359 177 109 16 213 7 335 67"/>
+    <path stroke="#f8f1d0" stroke-width="9" stroke-opacity=".65" d="M448 1542c99-94 199-177 347-201 149-24 313 15 459 67"/>
+    <path stroke="#f8f1d0" stroke-width="8" stroke-opacity=".6" d="M246 1204c165 35 327 67 488 42 196-31 319-115 495-182"/>
+  </g>
+
+  <g fill="none" stroke="#b7c6d8" stroke-width="4" stroke-opacity=".32">
+    <path d="M431 1419c95-78 244-119 398-119 158 0 305 43 395 124"/>
+    <path d="M469 1524c119-42 248-53 380-30 136 24 236 78 314 147"/>
+    <path d="M520 1657c89-44 203-54 322-35 105 17 194 56 262 103"/>
+    <path d="M557 1272c64 117 137 213 229 301 89 85 198 151 328 198"/>
+    <path d="M750 1240c-21 91-28 184-22 279 7 111 33 208 78 296"/>
+    <path d="M942 1262c-34 86-61 171-70 258-11 107 4 206 45 298"/>
+  </g>
+
+  <g fill="#dbeafe" fill-opacity=".88" font-family="Inter, Arial, sans-serif" font-weight="800" text-anchor="middle">
+    <text x="805" y="1548" font-size="54" letter-spacing="8" opacity=".78">LOS SANTOS</text>
+    <text x="822" y="463" font-size="44" letter-spacing="7" opacity=".70">BLAINE COUNTY</text>
+    <text x="812" y="1214" font-size="30" letter-spacing="5" opacity=".55">VINEWOOD</text>
+    <text x="1038" y="1008" font-size="24" letter-spacing="4" opacity=".48">SANDY SHORES</text>
+    <text x="426" y="1114" font-size="23" letter-spacing="4" opacity=".45">ZANCUDO</text>
+    <text x="775" y="1910" font-size="25" letter-spacing="4" opacity=".42">PORT OF LS</text>
+    <text x="800" y="160" font-size="24" letter-spacing="10" opacity=".45">NORTH</text>
+  </g>
+
+  <g stroke="#7dd3fc" stroke-opacity=".22" stroke-width="3" fill="none">
+    <circle cx="800" cy="1050" r="180"/>
+    <circle cx="800" cy="1050" r="420"/>
+    <circle cx="800" cy="1050" r="660"/>
+    <path d="M800 90v1920M160 1050h1280"/>
+  </g>
+
+  <g fill="#0f172a" fill-opacity=".75" stroke="#67e8f9" stroke-opacity=".25">
+    <rect x="48" y="1850" width="350" height="170" rx="28"/>
+    <text x="82" y="1912" fill="#67e8f9" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="900" letter-spacing="4">LEGACY ATLAS</text>
+    <text x="82" y="1960" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="700">Livekarta · GTA/FiveM</text>
+    <text x="82" y="1992" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700">Använd FIVEM_MAP_IMAGE_URL för egen 4K/8K-karta</text>
+  </g>
+</svg>
